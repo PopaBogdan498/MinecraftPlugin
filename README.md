@@ -1,0 +1,2 @@
+# MinecraftPlugin
+First Minecraft Plugin
