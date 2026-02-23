@@ -1,0 +1,6 @@
+name: FirstPlugin
+version: '1.0-SNAPSHOT'
+main: com.firstPlugin.FirstPlugin
+api-version: '1.21'
+authors: [ eu ]
+description: blablabla ig
